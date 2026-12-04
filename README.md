@@ -98,7 +98,7 @@ I'm a Full-Stack Developer focused on building modern, secure, and reliable web 
   </a>
   &nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://vjudge.net/user/mamun_the_noob" style="display:inline-block;">
-    <img src="https://vjudge.net/favicon.ico" height="35" alt="vJudge" />
+    <img src="hteight="170" src="https://github-readme-stats.vercel.app/api?username=A8dullah-Al-Mamun&stps://vjudge.net/favicon.ico" height="35" alt="vJudge" />
   </a>
   &nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://www.hackerrank.com/profile/a8dullah_al_mam1" style="display:inline-block;">
@@ -110,11 +110,12 @@ I'm a Full-Stack Developer focused on building modern, secure, and reliable web 
 
 ### GitHub Activity
 
+<!-- 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=A8dullah-Al-Mamun&show_icons=true&hide_border=true&theme=transparent&title_color=1f6feb&icon_color=1f6feb&text_color=8b949e&count_private=true" alt="GitHub stats" />
+  <img hhow_icons=true&hide_border=true&theme=transparent&title_color=1f6feb&icon_color=1f6feb&text_color=8b949e&count_private=true" alt="GitHub stats" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=A8dullah-Al-Mamun&layout=compact&hide_border=true&theme=transparent&title_color=1f6feb&text_color=8b949e&langs_count=6" alt="Most used languages" />
 </p>
-
+-->
 ---
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/A8dullah-Al-Mamun/A8dullah-Al-Mamun/output/github-snake-dark.svg" />
