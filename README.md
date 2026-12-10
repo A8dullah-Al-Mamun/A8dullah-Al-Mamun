@@ -104,6 +104,7 @@ I'm a Full-Stack Developer focused on building modern, secure, and reliable web 
   <a href="https://www.hackerrank.com/profile/a8dullah_al_mam1" style="display:inline-block;">
     <img src="https://cdn.simpleicons.org/hackerrank/00EA64" height="35" alt="HackerRank" />
   </a>
+  
 </p>
 
 ---
