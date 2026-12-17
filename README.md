@@ -19,8 +19,7 @@ I'm a Full-Stack Developer focused on building modern, secure, and reliable web 
 
 ###  Tech Stack
 
-<h4 align="center">Languages</h4>
-
+<h4 align="center">Languages</h4>  
 <p align="center">
   <img src="https://skillicons.dev/icons?i=c,cpp,js,ts,python,html,css&theme=dark&perline=7" height="70" />
 </p>
@@ -63,7 +62,7 @@ I'm a Full-Stack Developer focused on building modern, secure, and reliable web 
   </a>
   <!-- &nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://github.com/A8dullah-Al-Mamun" style="display:inline-block;">
-    <img src="https://skillicons.dev/icons?i=github&theme=dark" height="35" alt="GitHub" />
+    <img src="https://skillicons.dev/icons?i=github&theme=dark" height="35" alt="GitHub" />  
   </a> -->
   &nbsp;&nbsp;&nbsp;&nbsp;
   <a href="mailto:a8dullah.al.mamun@gmail.com" style="display:inline-block;">
